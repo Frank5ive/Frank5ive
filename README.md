@@ -32,6 +32,7 @@
 
 | Project | Description |
 |---|---|
+| [**Pulseboard**](https://github.com/Frank5ive/pulseboard) | Local project, ticket and time tracker with performance analytics. One Go binary, SQLite |
 | [**ChatApp-in-GO**](https://github.com/Frank5ive/ChatApp-in-GO) | Real-time chat app in Go with WebSockets |
 | [**Auth_Service**](https://github.com/Frank5ive/Auth_Service) | Login service with email OTP and JWT token refresh |
 | [**Personal-Finance-Tracker**](https://github.com/Frank5ive/Personal-Finance-Tracker) | Backend for tracking income and expenses |
@@ -42,7 +43,7 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Frank5ive&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frank5ive&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Frank5ive?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Frank5ive?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=24292e" /></a>
+<a href="https://github.com/Frank5ive?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FFrank5ive&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=24292e" /></a>
 
 </div>
