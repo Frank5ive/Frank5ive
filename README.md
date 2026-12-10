@@ -1,49 +1,63 @@
 <div align="center">
 
-# Frank Gondwe
+<img src="assets/banner.svg" alt="Frank Gondwe, Software Engineer. Go APIs that stay simple." width="100%">
 
-### Software Engineer
+<br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/frank-gondwe-502187220/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/FrankGondwe11)
+I build backends in Go: APIs, real-time systems and tools that ship as a single binary.
+
+<br>
+
+<p align="center"><a href="https://www.linkedin.com/in/frank-gondwe-502187220/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="38"></a>&nbsp;&nbsp;<a href="https://x.com/FrankGondwe11"><img src="assets/btn-x.svg" alt="X" height="38"></a></p>
 
 </div>
 
----
+<br>
 
-## Tech stack
+## Building now
 
 <div align="center">
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+<a href="https://github.com/Frank5ive/pulseboard"><img src="assets/shot-today.svg" alt="Pulseboard's Today page: a six-segment performance dial, a timeline of planned and tracked time, and the next tickets to work on" width="100%"></a>
 </div>
 
----
+<br>
 
-## Projects
+**[Pulseboard](https://github.com/Frank5ive/pulseboard)** is a local, offline project and time tracker that scores how you're performing, with dashboards in the style of Amazon QuickSight. Go renders all of it: the pages, the SVG charts and the markdown. One binary, SQLite, no cloud.
 
-| Project | Description |
-|---|---|
-| [**Pulseboard**](https://github.com/Frank5ive/pulseboard) | Local project, ticket and time tracker with performance analytics. One Go binary, SQLite |
-| [**ChatApp-in-GO**](https://github.com/Frank5ive/ChatApp-in-GO) | Real-time chat app in Go with WebSockets |
-| [**Auth_Service**](https://github.com/Frank5ive/Auth_Service) | Login service with email OTP and JWT token refresh |
-| [**Personal-Finance-Tracker**](https://github.com/Frank5ive/Personal-Finance-Tracker) | Backend for tracking income and expenses |
-| [**Transacrion**](https://github.com/Frank5ive/Transacrion) | Full-stack system for authentication and transactions |
-| [**BuildingAgents**](https://github.com/Frank5ive/BuildingAgents) | Reusable framework for building AI agents |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Frank5ive/pulseboard"><img src="assets/shot-insights.svg" alt="Pulseboard's Insights page: KPI tiles, gauges, a forecast line chart and a donut chart" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Frank5ive/pulseboard"><img src="assets/shot-tickets.svg" alt="Pulseboard's Tickets page: a kanban board with checklist progress and a start button on each card" width="100%"></a></td>
+</tr>
+</table>
 
----
+## Selected work
 
-<div align="center">
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Frank5ive/Goforge"><img src="assets/card-goforge.svg" alt="Goforge: generate production-ready Go REST APIs" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Frank5ive/BasicSystemMonitor"><img src="assets/card-sysmon.svg" alt="BasicSystemMonitor: a terminal system monitor in Go" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Frank5ive/ChatApp-in-GO"><img src="assets/card-chat.svg" alt="ChatApp-in-GO: real-time chat over WebSockets" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Frank5ive/Transacrion"><img src="assets/card-transacrion.svg" alt="Transacrion: Node.js and C++ financial transactions" width="100%"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Frank5ive/BuildingAgents"><img src="assets/card-agents.svg" alt="BuildingAgents: a reusable AI agent framework" width="100%"></a></td>
+<td width="50%"><a href="https://github.com/Frank5ive/Auth_Service"><img src="assets/card-auth.svg" alt="Auth_Service: a Node.js authentication microservice" width="100%"></a></td>
+</tr>
+</table>
 
-<a href="https://github.com/Frank5ive?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Frank5ive?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=24292e" /></a>
-<a href="https://github.com/Frank5ive?tab=repositories"><img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FFrank5ive&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=24292e" /></a>
+Also: [Personal-Finance-Tracker](https://github.com/Frank5ive/Personal-Finance-Tracker) (Node.js, Express, MySQL) and [more on my repositories page](https://github.com/Frank5ive?tab=repositories).
 
-</div>
+## What I write
+
+<img src="assets/languages.svg" alt="Language mix across my public repositories: Go 43 percent, C++ 26 percent, JavaScript 16 percent" width="100%">
+
+## Tools I reach for
+
+<img src="assets/stack.svg" alt="Go, C++, C, JavaScript, Python, Node.js, React, Prisma, WebSockets, SQLite, PostgreSQL, MySQL, Docker, Git" width="520">
+
+<br>
+
+<sub>Every image on this page is drawn by Go and lives in this repo, so nothing here depends on a third-party service. Regenerate them with <code>go run ./tools/assets</code>.</sub>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 188" width="560" height="188" role="img" aria-label="Goforge: Generate production-ready Go REST APIs: tested CRUD, four databases, CI and Docker, built for AI agents too.">
+<style>text{font-family:ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif}</style>
+<rect x=".5" y=".5" width="559" height="187" rx="16" fill="#0A3445" stroke="#124A5E"/>
+<rect x="0" y="26" width="5" height="136" rx="2.5" fill="#00ADD8"/>
+<text x="34" y="52" font-size="24" font-weight="800" letter-spacing="-.4" fill="#F2FBFE">Goforge</text>
+<text x="34" y="86" font-size="15.5" fill="#A9CBD6">Generate production-ready Go REST APIs: tested CRUD, four</text><text x="34" y="109" font-size="15.5" fill="#A9CBD6">databases, CI and Docker, built for AI agents too.</text><circle cx="40" cy="165" r="6" fill="#00ADD8"/><text x="52" y="170" font-size="14" font-weight="600" fill="#F2FBFE">Go</text></svg>

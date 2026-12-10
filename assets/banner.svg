@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+<title id="t">Frank Gondwe, Software Engineer</title><desc id="d">Go APIs, real-time systems and single-binary tools. A heartbeat line runs across the banner.</desc>
+<style>
+text{font-family:ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif}
+.ecg{stroke-dasharray:2830;animation:draw 3.4s cubic-bezier(.3,.6,.2,1) .3s backwards}
+@keyframes draw{from{stroke-dashoffset:2830}to{stroke-dashoffset:0}}
+.p{opacity:0;animation:cycle 12s infinite}.p1{opacity:1}.p2{animation-delay:4s}.p3{animation-delay:8s}
+@keyframes cycle{0%{opacity:0;transform:translateY(10px)}5%,28%{opacity:1;transform:none}33%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ecg{animation:none}.p{animation:none}.p1{opacity:1}}
+</style>
+<rect width="1200" height="380" fill="#062B3A"/>
+<g stroke="#00ADD8" stroke-opacity=".07" stroke-width="1" fill="none"><path d="M0 0V380"/><path d="M40 0V380"/><path d="M80 0V380"/><path d="M120 0V380"/><path d="M160 0V380"/><path d="M200 0V380"/><path d="M240 0V380"/><path d="M280 0V380"/><path d="M320 0V380"/><path d="M360 0V380"/><path d="M400 0V380"/><path d="M440 0V380"/><path d="M480 0V380"/><path d="M520 0V380"/><path d="M560 0V380"/><path d="M600 0V380"/><path d="M640 0V380"/><path d="M680 0V380"/><path d="M720 0V380"/><path d="M760 0V380"/><path d="M800 0V380"/><path d="M840 0V380"/><path d="M880 0V380"/><path d="M920 0V380"/><path d="M960 0V380"/><path d="M1000 0V380"/><path d="M1040 0V380"/><path d="M1080 0V380"/><path d="M1120 0V380"/><path d="M1160 0V380"/><path d="M1200 0V380"/><path d="M0 0 H1200"/><path d="M0 40 H1200"/><path d="M0 80 H1200"/><path d="M0 120 H1200"/><path d="M0 160 H1200"/><path d="M0 200 H1200"/><path d="M0 240 H1200"/><path d="M0 280 H1200"/><path d="M0 320 H1200"/><path d="M0 360 H1200"/></g>
+<text x="72" y="150" font-size="98" font-weight="800" letter-spacing="-3" fill="#F2FBFE">Frank Gondwe</text>
+<text x="76" y="208" font-size="35" font-weight="600" fill="#00ADD8">Software Engineer</text>
+<text class="p p1" x="72" y="262" font-size="27" fill="#A9CBD6">Go APIs that stay simple.</text><text class="p p2" x="72" y="262" font-size="27" fill="#A9CBD6">Real-time systems over WebSockets.</text><text class="p p3" x="72" y="262" font-size="27" fill="#A9CBD6">Tools that ship as a single binary.</text>
+<path class="ecg" d="M0,335 L740,335 L754,322 L768,335 L788,335 L794,355 L805,130 L816,380 L824,335 L848,335 L864,311 L880,335 L890,335 L904,322 L918,335 L938,335 L944,355 L955,130 L966,380 L974,335 L998,335 L1014,311 L1030,335 L1040,335 L1054,322 L1068,335 L1088,335 L1094,355 L1105,130 L1116,380 L1124,335 L1148,335 L1164,311 L1180,335 L1200,335" fill="none" stroke="#00ADD8" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle r="7" fill="#FFB020" opacity="0"><set attributeName="opacity" to="1" begin="3.7s"/><animateMotion dur="6s" begin="3.7s" repeatCount="indefinite" path="M0,335 L740,335 L754,322 L768,335 L788,335 L794,355 L805,130 L816,380 L824,335 L848,335 L864,311 L880,335 L890,335 L904,322 L918,335 L938,335 L944,355 L955,130 L966,380 L974,335 L998,335 L1014,311 L1030,335 L1040,335 L1054,322 L1068,335 L1088,335 L1094,355 L1105,130 L1116,380 L1124,335 L1148,335 L1164,311 L1180,335 L1200,335"/></circle>
+</svg>
