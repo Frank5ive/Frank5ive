@@ -18,6 +18,9 @@ import (
 	"strings"
 )
 
+// gopherX is where the gopher's left edge sits in the banner.
+const gopherX = 1010.0
+
 const (
 	deep   = "#062B3A" // banner and chrome
 	panel  = "#0A3445"
@@ -42,17 +45,32 @@ func write(name, body string) {
 
 // ---------- banner ----------
 
+// gopherSVG inlines the official Go gopher (assets/gopher.svg) at (x, y) with the
+// given height. The Go gopher was designed by Renee French; this vector was made by
+// Takuya Ueda and is licensed CC BY 3.0 (see the README for the credit).
+func gopherSVG(x, y, h float64) string {
+	raw, err := os.ReadFile(filepath.Join(outDir, "gopher.svg"))
+	if err != nil {
+		log.Fatal(err)
+	}
+	src := string(raw)
+	open := strings.Index(src, "<svg")
+	body := src[strings.Index(src[open:], ">")+open+1 : strings.LastIndex(src, "</svg>")]
+	const vw, vh = 401.98, 559.472
+	return fmt.Sprintf(`<svg x="%.0f" y="%.0f" width="%.1f" height="%.0f" viewBox="0 0 %.2f %.3f" aria-hidden="true">%s</svg>`, x, y, h*vw/vh, h, vw, vh, body)
+}
+
 func banner() {
 	const w, h, base = 1200, 380, 335.0
 	// A heartbeat that flat-lines under the text and spikes on the open right side.
 	type pt struct{ x, y float64 }
 	pts := []pt{{0, base}}
-	for _, x0 := range []float64{800, 950, 1100} {
-		for _, o := range []pt{{-60, 0}, {-46, -13}, {-32, 0}, {-12, 0}, {-6, 20}, {5, -205}, {16, 45}, {24, 0}, {48, 0}, {64, -24}, {80, 0}} {
+	for _, x0 := range []float64{770, 905} {
+		for _, o := range []pt{{-60, 0}, {-46, -13}, {-32, 0}, {-12, 0}, {-6, 20}, {5, -205}, {16, 32}, {24, 0}, {48, 0}, {64, -24}, {80, 0}} {
 			pts = append(pts, pt{x0 + o.x, base + o.y})
 		}
 	}
-	pts = append(pts, pt{w, base})
+	pts = append(pts, pt{gopherX - 4, base}) // the line ends where the gopher stands
 	var d strings.Builder
 	length := 0.0
 	for i, p := range pts {
@@ -91,8 +109,9 @@ text{font-family:%s}
 <text x="76" y="208" font-size="35" font-weight="600" fill="%s">Software Engineer</text>
 %s
 <path class="ecg" d="%s" fill="none" stroke="%s" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+%s
 <circle r="7" fill="%s" opacity="0"><set attributeName="opacity" to="1" begin="3.7s"/><animateMotion dur="6s" begin="3.7s" repeatCount="indefinite" path="%s"/></circle>
-</svg>`, w, h, w, h, fonts, length+4, length+4, w, h, deep, cyan, grid.String(), ice, cyan, ph.String(), d.String(), cyan, amber, d.String()))
+</svg>`, w, h, w, h, fonts, length+4, length+4, w, h, deep, cyan, grid.String(), ice, cyan, ph.String(), d.String(), cyan, gopherSVG(gopherX, base-205, 205), amber, d.String()))
 }
 
 // ---------- language bar ----------
@@ -163,8 +182,6 @@ func cards() []card {
 		{"sysmon", "BasicSystemMonitor", "A configurable terminal system monitor on Bubble Tea: CPU, RAM, disk, network and a sortable process list.", []lang{goL}},
 		{"chat", "ChatApp-in-GO", "Real-time chat over WebSockets with presence and private chats, in Go with a vanilla JavaScript front end.", []lang{goL, js}},
 		{"transacrion", "Transacrion", "Node.js auth and proxy in front of a C++ Crow service for high-precision financial transactions, on MySQL.", []lang{cpp, js}},
-		{"agents", "BuildingAgents", "A reusable framework for building AI agents that can be repurposed quickly for different use cases.", []lang{js}},
-		{"auth", "Auth_Service", "Node.js auth microservice on Prisma: email OTP, JWT token refresh, rate limiting and secure cookies.", []lang{js}},
 	}
 	for _, c := range cs {
 		var lines strings.Builder
@@ -187,29 +204,7 @@ func cards() []card {
 	return cs
 }
 
-// ---------- chips and buttons ----------
-
-func chips(name string, groups [][]string) {
-	const lineH = 44.0
-	var b strings.Builder
-	w := 0.0
-	for gi, g := range groups {
-		x := 0.0
-		for _, t := range g {
-			cw := float64(len(t))*8.6 + 30
-			fill, stroke, ink := panel, edge, ice
-			if gi == 0 && t == "Go" { // the headline language
-				fill, stroke, ink = cyan, cyan, deep
-			}
-			fmt.Fprintf(&b, `<rect x="%.1f" y="%.1f" width="%.1f" height="32" rx="16" fill="%s" stroke="%s"/><text x="%.1f" y="%.1f" font-size="14.5" font-weight="700" text-anchor="middle" fill="%s">%s</text>`,
-				x+.5, float64(gi)*lineH+.5, cw, fill, stroke, x+cw/2, float64(gi)*lineH+21, ink, esc(t))
-			x += cw + 10
-		}
-		w = math.Max(w, x-10)
-	}
-	h := int(float64(len(groups))*lineH) - 12
-	write(name, fmt.Sprintf(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %.0f %d" width="%.0f" height="%d" role="img" aria-label="Tools"><style>text{font-family:%s}</style>%s</svg>`, w+2, h, w+2, h, fonts, b.String()))
-}
+// ---------- buttons ----------
 
 func button(file, label, fill string) {
 	w := float64(len(label))*10 + 64
@@ -248,14 +243,7 @@ func main() {
 	banner()
 	languages()
 	cards()
-	chips("stack.svg", [][]string{
-		{"Go", "C++", "C", "JavaScript", "Python"},
-		{"Node.js", "React", "Prisma", "WebSockets"},
-		{"SQLite", "PostgreSQL", "MySQL", "Docker", "Git"},
-	})
 	button("btn-linkedin.svg", "LinkedIn", "#0A66C2")
 	button("btn-x.svg", "X", "#111111")
 	shot("today", "pulseboard · localhost:8787/today")
-	shot("insights", "pulseboard · localhost:8787/insights")
-	shot("tickets", "pulseboard · localhost:8787/tickets")
 }

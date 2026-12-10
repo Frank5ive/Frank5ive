@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 188" width="560" height="188" role="img" aria-label="Auth_Service: Node.js auth microservice on Prisma: email OTP, JWT token refresh, rate limiting and secure cookies.">
-<style>text{font-family:ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', Helvetica, Arial, sans-serif}</style>
-<rect x=".5" y=".5" width="559" height="187" rx="16" fill="#0A3445" stroke="#124A5E"/>
-<rect x="0" y="26" width="5" height="136" rx="2.5" fill="#F1E05A"/>
-<text x="34" y="52" font-size="24" font-weight="800" letter-spacing="-.4" fill="#F2FBFE">Auth_Service</text>
-<text x="34" y="86" font-size="15.5" fill="#A9CBD6">Node.js auth microservice on Prisma: email OTP, JWT token</text><text x="34" y="109" font-size="15.5" fill="#A9CBD6">refresh, rate limiting and secure cookies.</text><circle cx="40" cy="165" r="6" fill="#F1E05A"/><text x="52" y="170" font-size="14" font-weight="600" fill="#F2FBFE">JavaScript</text></svg>
